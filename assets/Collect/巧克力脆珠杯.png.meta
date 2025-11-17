@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "cf79959e-0add-4337-9628-bcbd1b0f3171",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 104,
+  "height": 101,
+  "platformSettings": {},
+  "subMetas": {
+    "巧克力脆珠杯": {
+      "ver": "1.0.6",
+      "uuid": "fa971a24-f6a5-4124-ae96-f8921610424e",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "cf79959e-0add-4337-9628-bcbd1b0f3171",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 104,
+      "height": 101,
+      "rawWidth": 104,
+      "rawHeight": 101,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

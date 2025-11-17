@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "d2ec7f24-3f71-4cc0-ac6b-432e5b371ad2",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 72,
+  "height": 106,
+  "platformSettings": {},
+  "subMetas": {
+    "杨梅冰冰酪": {
+      "ver": "1.0.6",
+      "uuid": "9bb74cd6-8515-4d22-80b9-23094b83ea46",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "d2ec7f24-3f71-4cc0-ac6b-432e5b371ad2",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 72,
+      "height": 106,
+      "rawWidth": 72,
+      "rawHeight": 106,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

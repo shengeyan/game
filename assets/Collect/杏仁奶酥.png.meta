@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "f7795910-9d58-4cc4-8aa3-ef2e499c7de5",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 113,
+  "height": 86,
+  "platformSettings": {},
+  "subMetas": {
+    "杏仁奶酥": {
+      "ver": "1.0.6",
+      "uuid": "29e400e6-e7d7-475f-9afd-34bf84eb366a",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "f7795910-9d58-4cc4-8aa3-ef2e499c7de5",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 113,
+      "height": 86,
+      "rawWidth": 113,
+      "rawHeight": 86,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

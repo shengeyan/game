@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "f091755c-6a82-41ab-82b2-1353de732871",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 105,
+  "height": 106,
+  "platformSettings": {},
+  "subMetas": {
+    "什锦蔬果汁": {
+      "ver": "1.0.6",
+      "uuid": "6c21b05a-5daf-4857-926b-962cfa7c8ed3",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "f091755c-6a82-41ab-82b2-1353de732871",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 105,
+      "height": 106,
+      "rawWidth": 105,
+      "rawHeight": 106,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

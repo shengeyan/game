@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "c67d9cac-a1d3-435b-a75e-848e4f7173ee",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 98,
+  "height": 65,
+  "platformSettings": {},
+  "subMetas": {
+    "红丝绒蛋糕": {
+      "ver": "1.0.6",
+      "uuid": "f4f3219e-858b-4ba9-9d65-dbc770b964a6",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "c67d9cac-a1d3-435b-a75e-848e4f7173ee",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 98,
+      "height": 65,
+      "rawWidth": 98,
+      "rawHeight": 65,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

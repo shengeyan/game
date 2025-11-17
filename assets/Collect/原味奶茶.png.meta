@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "bc06f091-38e2-4512-8a82-2974eb2fdb16",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 62,
+  "height": 105,
+  "platformSettings": {},
+  "subMetas": {
+    "原味奶茶": {
+      "ver": "1.0.6",
+      "uuid": "121f1cfe-8505-4833-9567-dd67e1f748da",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "bc06f091-38e2-4512-8a82-2974eb2fdb16",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 62,
+      "height": 105,
+      "rawWidth": 62,
+      "rawHeight": 105,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

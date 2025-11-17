@@ -1,0 +1,486 @@
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.Collect_TianPin = exports.Collect_NaiCha = undefined;
+exports.Collect_NaiCha = [{
+  id: 1,
+  unlock: 2,
+  name: "原味奶茶"
+}, {
+  id: 2,
+  unlock: 4,
+  name: "珍珠奶茶"
+}, {
+  id: 3,
+  unlock: 6,
+  name: "芒芒甘露"
+}, {
+  id: 4,
+  unlock: 8,
+  name: "西瓜啵啵"
+}, {
+  id: 5,
+  unlock: 10,
+  name: "芋泥啵啵"
+}, {
+  id: 6,
+  unlock: 12,
+  name: "布丁奶茶"
+}, {
+  id: 7,
+  unlock: 14,
+  name: "黑糖啵啵"
+}, {
+  id: 8,
+  unlock: 16,
+  name: "薄荷黑巧"
+}, {
+  id: 9,
+  unlock: 18,
+  name: "麻薯芋芋"
+}, {
+  id: 10,
+  unlock: 20,
+  name: "抹茶冰冰乐"
+}, {
+  id: 11,
+  unlock: 22,
+  name: "玫瑰荔枝云朵"
+}, {
+  id: 12,
+  unlock: 24,
+  name: "泰奶珠珠"
+}, {
+  id: 13,
+  unlock: 26,
+  name: "桂桂小圆子"
+}, {
+  id: 14,
+  unlock: 28,
+  name: "肉肉葡萄"
+}, {
+  id: 15,
+  unlock: 30,
+  name: "霸王水果茶"
+}, {
+  id: 16,
+  unlock: 32,
+  name: "芝芝奶茶"
+}, {
+  id: 17,
+  unlock: 34,
+  name: "杨梅冰冰酪"
+}, {
+  id: 18,
+  unlock: 36,
+  name: "绿豆沙沙牛乳"
+}, {
+  id: 19,
+  unlock: 38,
+  name: "卡布奇诺"
+}, {
+  id: 20,
+  unlock: 40,
+  name: "焦糖玛奇朵"
+}, {
+  id: 21,
+  unlock: 42,
+  name: "海盐奶绿"
+}, {
+  id: 22,
+  unlock: 44,
+  name: "金桔柠檬茶"
+}, {
+  id: 23,
+  unlock: 46,
+  name: "香蕉拿铁"
+}, {
+  id: 24,
+  unlock: 48,
+  name: "美式咖啡"
+}, {
+  id: 25,
+  unlock: 50,
+  name: "长岛冰茶"
+}, {
+  id: 26,
+  unlock: 52,
+  name: "莫吉托"
+}, {
+  id: 27,
+  unlock: 54,
+  name: "自由古巴"
+}, {
+  id: 28,
+  unlock: 56,
+  name: "金汤力"
+}, {
+  id: 29,
+  unlock: 58,
+  name: "龙舌兰日出"
+}, {
+  id: 30,
+  unlock: 60,
+  name: "海盐柠檬"
+}, {
+  id: 31,
+  unlock: 62,
+  name: "什锦蔬果汁"
+}, {
+  id: 32,
+  unlock: 64,
+  name: "芝芝奇异果"
+}, {
+  id: 33,
+  unlock: 66,
+  name: "草莓乳酸菌"
+}, {
+  id: 34,
+  unlock: 68,
+  name: "芝士草莓牛乳"
+}, {
+  id: 35,
+  unlock: 70,
+  name: "鸭屎香柠檬茶"
+}, {
+  id: 36,
+  unlock: 72,
+  name: "巴旦木雪顶咖啡"
+}, {
+  id: 37,
+  unlock: 74,
+  name: "茉莉白桃酒"
+}, {
+  id: 38,
+  unlock: 76,
+  name: "奥利奥抹茶牛乳"
+}, {
+  id: 39,
+  unlock: 78,
+  name: "椰子水"
+}, {
+  id: 40,
+  unlock: 80,
+  name: "荔枝酒酿"
+}, {
+  id: 41,
+  unlock: 82,
+  name: "桂花酒酿拿铁"
+}, {
+  id: 42,
+  unlock: 84,
+  name: "青柠气泡水"
+}, {
+  id: 43,
+  unlock: 86,
+  name: "荔枝爆柠茶"
+}, {
+  id: 44,
+  unlock: 88,
+  name: "荔枝奶绿"
+}, {
+  id: 45,
+  unlock: 90,
+  name: "蓝橙伏特加"
+}, {
+  id: 46,
+  unlock: 92,
+  name: "红梁椰梦"
+}, {
+  id: 47,
+  unlock: 94,
+  name: "幽夜葡萄"
+}, {
+  id: 48,
+  unlock: 96,
+  name: "微醺玫瑰"
+}, {
+  id: 49,
+  unlock: 98,
+  name: "紫罗兰之梦"
+}, {
+  id: 50,
+  unlock: 100,
+  name: "青苹果乐园"
+}, {
+  id: 51,
+  unlock: 102,
+  name: "桃桃茉莉"
+}, {
+  id: 52,
+  unlock: 104,
+  name: "血腥玛丽"
+}, {
+  id: 53,
+  unlock: 106,
+  name: "椰林飘香"
+}, {
+  id: 54,
+  unlock: 108,
+  name: "冰川"
+}, {
+  id: 55,
+  unlock: 110,
+  name: "奶油威士忌"
+}, {
+  id: 56,
+  unlock: 112,
+  name: "苹果气泡饮"
+}, {
+  id: 57,
+  unlock: 114,
+  name: "鸡尾酒"
+}, {
+  id: 58,
+  unlock: 116,
+  name: "椰子糖咖啡"
+}, {
+  id: 59,
+  unlock: 118,
+  name: "燕麦拿铁"
+}, {
+  id: 60,
+  unlock: 120,
+  name: "话梅气泡饮"
+}];
+exports.Collect_TianPin = [{
+  id: 1,
+  unlock: 3,
+  name: "红豆年糕汤"
+}, {
+  id: 2,
+  unlock: 5,
+  name: "南瓜芝士挞"
+}, {
+  id: 3,
+  unlock: 7,
+  name: "巧克力脆珠杯"
+}, {
+  id: 4,
+  unlock: 9,
+  name: "蓝莓巴斯克"
+}, {
+  id: 5,
+  unlock: 11,
+  name: "伯爵茶曲奇"
+}, {
+  id: 6,
+  unlock: 13,
+  name: "榴莲千层"
+}, {
+  id: 7,
+  unlock: 15,
+  name: "青柠芝士冻"
+}, {
+  id: 8,
+  unlock: 17,
+  name: "冰淇淋三明治"
+}, {
+  id: 9,
+  unlock: 19,
+  name: "慕斯蛋糕"
+}, {
+  id: 10,
+  unlock: 21,
+  name: "圣诞树蛋糕"
+}, {
+  id: 11,
+  unlock: 23,
+  name: "黑白姜饼人"
+}, {
+  id: 12,
+  unlock: 25,
+  name: "芒果雪葩"
+}, {
+  id: 13,
+  unlock: 27,
+  name: "香蕉船"
+}, {
+  id: 14,
+  unlock: 29,
+  name: "奶油面包"
+}, {
+  id: 15,
+  unlock: 31,
+  name: "苹果派"
+}, {
+  id: 16,
+  unlock: 33,
+  name: "焦糖布丁"
+}, {
+  id: 17,
+  unlock: 35,
+  name: "抹茶刨冰"
+}, {
+  id: 18,
+  unlock: 37,
+  name: "杏仁豆腐"
+}, {
+  id: 19,
+  unlock: 39,
+  name: "马卡龙"
+}, {
+  id: 20,
+  unlock: 41,
+  name: "可露丽"
+}, {
+  id: 21,
+  unlock: 43,
+  name: "拿破仑"
+}, {
+  id: 22,
+  unlock: 45,
+  name: "玛德琳"
+}, {
+  id: 23,
+  unlock: 47,
+  name: "奶油瑞士卷"
+}, {
+  id: 24,
+  unlock: 49,
+  name: "提拉米苏"
+}, {
+  id: 25,
+  unlock: 51,
+  name: "布朗尼"
+}, {
+  id: 26,
+  unlock: 53,
+  name: "坚果可可脆片"
+}, {
+  id: 27,
+  unlock: 55,
+  name: "红丝绒蛋糕"
+}, {
+  id: 28,
+  unlock: 57,
+  name: "橙香巴巴露亚"
+}, {
+  id: 29,
+  unlock: 59,
+  name: "铜锣烧"
+}, {
+  id: 30,
+  unlock: 61,
+  name: "红豆鲷鱼烧"
+}, {
+  id: 31,
+  unlock: 63,
+  name: "甜甜圈（经典款）"
+}, {
+  id: 32,
+  unlock: 65,
+  name: "棉花糖烤吐司"
+}, {
+  id: 33,
+  unlock: 67,
+  name: "洛代夫面包"
+}, {
+  id: 34,
+  unlock: 69,
+  name: "牛角包"
+}, {
+  id: 35,
+  unlock: 71,
+  name: "红豆吐司"
+}, {
+  id: 36,
+  unlock: 73,
+  name: "葡式蛋挞"
+}, {
+  id: 37,
+  unlock: 75,
+  name: "芝士芋泥菠萝包"
+}, {
+  id: 38,
+  unlock: 77,
+  name: "肠仔包"
+}, {
+  id: 39,
+  unlock: 79,
+  name: "蝴蝶酥"
+}, {
+  id: 40,
+  unlock: 81,
+  name: "青柠乳酪面包"
+}, {
+  id: 41,
+  unlock: 83,
+  name: "岩烧芝士面包"
+}, {
+  id: 42,
+  unlock: 85,
+  name: "草莓恋之心"
+}, {
+  id: 43,
+  unlock: 87,
+  name: "流心蛋黄酥"
+}, {
+  id: 44,
+  unlock: 89,
+  name: "黄油小面包"
+}, {
+  id: 45,
+  unlock: 91,
+  name: "芒椰酸奶包"
+}, {
+  id: 46,
+  unlock: 93,
+  name: "桂花糕"
+}, {
+  id: 47,
+  unlock: 95,
+  name: "青团"
+}, {
+  id: 48,
+  unlock: 97,
+  name: "鲜花饼"
+}, {
+  id: 49,
+  unlock: 99,
+  name: "核桃酥"
+}, {
+  id: 50,
+  unlock: 101,
+  name: "红豆抹茶布丁"
+}, {
+  id: 51,
+  unlock: 103,
+  name: "绿豆糕"
+}, {
+  id: 52,
+  unlock: 105,
+  name: "冰面包"
+}, {
+  id: 53,
+  unlock: 107,
+  name: "水果蛋挞"
+}, {
+  id: 54,
+  unlock: 109,
+  name: "布丁面包"
+}, {
+  id: 55,
+  unlock: 111,
+  name: "海苔肉松面包"
+}, {
+  id: 56,
+  unlock: 113,
+  name: "核桃包"
+}, {
+  id: 57,
+  unlock: 115,
+  name: "烤牛奶块"
+}, {
+  id: 58,
+  unlock: 117,
+  name: "杏仁奶酥"
+}, {
+  id: 59,
+  unlock: 119,
+  name: "青提奶冻"
+}, {
+  id: 60,
+  unlock: 121,
+  name: "坚果雪花酥"
+}];

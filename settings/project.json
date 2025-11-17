@@ -1,0 +1,29 @@
+{
+  "collision-matrix": [
+    [
+      true
+    ],
+    [
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false,
+      false
+    ]
+  ],
+  "group-list": [
+    "default",
+    "top",
+    "center",
+    "bottom"
+  ],
+  "last-module-event-record-time": 1763396294696
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "fb0bc2ea-e1ee-447c-878f-7a892d6f709f",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 82,
+  "height": 99,
+  "platformSettings": {},
+  "subMetas": {
+    "长岛冰茶": {
+      "ver": "1.0.6",
+      "uuid": "b8f911dd-765e-4c50-accb-be88315747f4",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "fb0bc2ea-e1ee-447c-878f-7a892d6f709f",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 82,
+      "height": 99,
+      "rawWidth": 82,
+      "rawHeight": 99,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

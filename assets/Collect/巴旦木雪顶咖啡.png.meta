@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "b5cd54ad-5f2b-4f35-9e9b-ae2c29410728",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 77,
+  "height": 106,
+  "platformSettings": {},
+  "subMetas": {
+    "巴旦木雪顶咖啡": {
+      "ver": "1.0.6",
+      "uuid": "3c0cc570-f3fb-418a-b3fc-d09ff8ca0467",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "b5cd54ad-5f2b-4f35-9e9b-ae2c29410728",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 77,
+      "height": 106,
+      "rawWidth": 77,
+      "rawHeight": 106,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "c604e46b-d086-416e-bc4b-3b43cd126bab",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 100,
+  "height": 106,
+  "platformSettings": {},
+  "subMetas": {
+    "芝芝奇异果": {
+      "ver": "1.0.6",
+      "uuid": "5873ea12-f386-404f-b43c-8fc3371af2ca",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "c604e46b-d086-416e-bc4b-3b43cd126bab",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 100,
+      "height": 106,
+      "rawWidth": 100,
+      "rawHeight": 106,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "b3ea9688-d9e5-4528-86ee-b9350f8c817a",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 113,
+  "height": 90,
+  "platformSettings": {},
+  "subMetas": {
+    "烤牛奶块": {
+      "ver": "1.0.6",
+      "uuid": "411c9074-6a72-4056-b3e5-774f9e4dee68",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "b3ea9688-d9e5-4528-86ee-b9350f8c817a",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 113,
+      "height": 90,
+      "rawWidth": 113,
+      "rawHeight": 90,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

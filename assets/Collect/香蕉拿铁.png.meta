@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "f66df7e5-827c-4bf2-9c1c-01341d500e9f",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 52,
+  "height": 105,
+  "platformSettings": {},
+  "subMetas": {
+    "香蕉拿铁": {
+      "ver": "1.0.6",
+      "uuid": "4cd364a4-8c17-41cc-9ba9-fa44263e13db",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "f66df7e5-827c-4bf2-9c1c-01341d500e9f",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 52,
+      "height": 105,
+      "rawWidth": 52,
+      "rawHeight": 105,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}
